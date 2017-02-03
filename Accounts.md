@@ -1,1 +1,1 @@
-# Accounts
+Transactions involve passing values from one account to another.
